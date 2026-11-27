@@ -1,0 +1,52 @@
+# Local workspace & scratch
+.workspace/
+.ignore/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build & Xbox UWP/MSIX Packaging outputs
+build/
+builds/
+dist/
+out/
+bin/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.appx
+*.msix
+*.appxbundle
+*.msixbundle
+*.appxupload
+*.tpz
+*.pck
+
+# Signing certificates & keys (never commit private keys)
+*.pfx
+*.pvk
+*.spc
+*.cer
+certs/
+
+# C++ / SCons artifacts
+*.o
+*.obj
+*.os
+*.a
+.sconsign.dblite
+config.log
+
+# Godot project cache
+.godot/
+.import/
+*.import
+export_presets.cfg

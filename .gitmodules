@@ -1,0 +1,3 @@
+# Git submodules configuration for godot-xbox-devmode (Godot ??).
+# Pin the target upstream Godot branch/tag via:
+#   git submodule add -b ?? https://github.com/godotengine/godot.git thirdparty/godot
