@@ -1,6 +1,6 @@
 # godot-xbox-devmode — Basic Makefile
 
-GODOT_VERSION  ?= ??
+GODOT_VERSION  ?= 4.6
 BUILD_DIR      ?= build
 DIST_DIR       ?= dist
 CERT_DIR       ?= certs
